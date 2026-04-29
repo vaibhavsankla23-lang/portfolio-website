@@ -1,0 +1,48 @@
+body { 
+    background-color: #0b0f1a; 
+    color: white; 
+    font-family: 'Inter', sans-serif; 
+    scroll-behavior: smooth; 
+}
+
+.glass-card { 
+    background: rgba(23, 28, 41, 0.7); 
+    backdrop-filter: blur(12px); 
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-card:hover { 
+    transform: translateY(-8px); 
+    border-color: rgba(96, 165, 250, 0.5); 
+}
+
+.code-window { 
+    background: #121723; 
+    border: 1px solid #2d3748; 
+}
+
+.btn-primary { 
+    background: #2a3a52; 
+    border: 1px solid #3e4e68; 
+    transition: all 0.3s ease; 
+}
+
+.btn-primary:hover { 
+    background: #3e4e68; 
+    transform: translateY(-2px); 
+}
+
+.tech-tag {
+    background: rgba(59, 130, 246, 0.1);
+    color: #60a5fa;
+    border: 1px solid rgba(59, 130, 246, 0.2);
+    font-size: 0.65rem;
+    padding: 3px 8px;
+    border-radius: 6px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+@keyframes blink { 50% { opacity: 0; } }
+.cursor { animation: blink 1s infinite; }
